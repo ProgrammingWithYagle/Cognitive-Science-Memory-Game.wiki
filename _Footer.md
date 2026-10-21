@@ -1,0 +1,1 @@
+Mind Mosaic · [Source](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game) · [MIT license](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/LICENSE) · Playful demonstrations, not ability assessments.
