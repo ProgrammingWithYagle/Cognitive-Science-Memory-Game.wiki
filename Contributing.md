@@ -22,7 +22,7 @@ Engine/network tests cover modes, difficulties, player counts, departure/reconne
 6. Publish a versioned release and verify the public download bytes. Deploy explicitly, then check the hosted version and a fresh online match.
 7. Keep human voice, WAN/TURN, paid AI and enjoyment checks marked untested until actually performed. Do not promise contest scores.
 
-[Current validation](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/VALIDATION_0.3.0.md) · [Publication kit](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/publishing/SUBMISSION.md) · [Human-playtest sheet](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/publishing/PLAYTEST.md)
+[Current validation](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/VALIDATION_0.3.1.md) · [Publication kit](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/publishing/SUBMISSION.md) · [Human-playtest sheet](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/publishing/PLAYTEST.md)
 
 ## Wiki maintenance
 
