@@ -6,9 +6,9 @@ A party for curious minds: **2–8 players**, one room code, three ways to remem
 
 ## Play
 
-- [Public preview](https://mind-mosaic-jsjx.onrender.com/). The last verified hosted version is 0.2.0; deploying 0.3.0 needs the owner's Render connection. Free hosting may sleep and lose rooms on restart.
+- **[Play publicly on Sites](https://mind-mosaic.yigallin0423.chatgpt.site/)**. The complete v0.3.1 browser game is live, with eight-player match/Leave/reconnect verification. No player sign-in is needed. The existing free room host can sleep and lose ephemeral rooms on restart.
 - [Windows portable downloads](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/releases). Extract the ZIP and open the EXE. No separate Node installation is needed. The app is unsigned.
-- In 0.3.0, try the **guided solo tour** from the home page before inviting friends. Four unscored rounds introduce scenes, sequences, attention cues and fact cards.
+- Try the **guided solo tour** from the home page before inviting friends. Four unscored rounds introduce scenes, sequences, attention cues and fact cards.
 
 ## Choose your group’s mood
 

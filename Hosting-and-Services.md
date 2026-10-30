@@ -4,7 +4,9 @@ Ordinary players need no hosting account or API key. Core gameplay, starter pack
 
 ## Online preview
 
-The existing preview is <https://mind-mosaic-jsjx.onrender.com/> in the owner's Render **My Workspace**. The last verified hosted version is **0.2.0**; the **0.3.0** publishing pass needs a fresh Render connection/deployment. The source branch is `codex/mind-mosaic`, with automatic deployment disabled. Move to protected `main` after the update is merged.
+**Play at <https://mind-mosaic.yigallin0423.chatgpt.site/>.** Sites serves the complete v0.3.1 browser game and forwards game API/WebSocket traffic to the existing single room server at <https://mind-mosaic-jsjx.onrender.com/> in the owner's Render **My Workspace**. Both serve v0.3.1, and an eight-client match through Sites passed. Players need no sign-in. [Deployment details](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/blob/codex/mind-mosaic/docs/SITES_HOSTING.md).
+
+The Render source branch is `codex/mind-mosaic`, with automatic deployment disabled. Move to protected `main` after the update is merged. The Sites source repository is separate; its gateway/build tooling is retained with the canonical game source.
 
 The free plan can sleep when idle and lose room state on restart. For sustained event hosting, the owner should explicitly choose an always-on service and persistent disk. This project does not silently purchase either. Keep a single game server instance.
 

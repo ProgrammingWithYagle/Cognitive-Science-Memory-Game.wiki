@@ -8,4 +8,4 @@
 - [Troubleshooting](Troubleshooting)
 - [Contributing and release checks](Contributing)
 
-[Play preview](https://mind-mosaic-jsjx.onrender.com/) · [Downloads](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/releases)
+[Play on Sites](https://mind-mosaic.yigallin0423.chatgpt.site/) · [Downloads](https://github.com/ProgrammingWithYagle/Cognitive-Science-Memory-Game/releases)
